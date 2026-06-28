@@ -17,7 +17,7 @@ export default function Page() {
 
   return (
     <main className="min-h-screen bg-white">
-      <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+      <article className="mx-auto max-w-3xl px-5 py-12 sm:px-6 lg:px-8">
         <HeroSection
           title={articleData.title}
           subtitle={articleData.subtitle}
